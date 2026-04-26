@@ -1,0 +1,608 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Shri Ram Tent House - Premium Wedding & Event Decoration Services. Tent House near me, Wedding Decor Services, Party Decorations in your city."/>
+  <meta name="keywords" content="Tent House near me, Wedding Decor Services, Party Decorations, Event Management, Shri Ram Tent House"/>
+  <title>Shri Ram Tent House | Premium Wedding & Event Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- FESTIVAL OFFER BANNER -->
+<div class="offer-banner" id="offerBanner">
+  🎉 Special Festival Offer: 20% OFF on all bookings this season! &nbsp;
+  <a href="#booking">Book Now</a>
+  <span class="close-banner" onclick="document.getElementById('offerBanner').style.display='none'">&times;</span>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <span class="logo-icon">🏮</span>
+      <div>
+        <h1>Shri Ram Tent House</h1>
+        <p>Est. Since Decades</p>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" data-en="Home" data-hi="होम">Home</a></li>
+      <li><a href="#about" data-en="About" data-hi="हमारे बारे में">About</a></li>
+      <li><a href="#services" data-en="Services" data-hi="सेवाएं">Services</a></li>
+      <li><a href="#gallery" data-en="Gallery" data-hi="गैलरी">Gallery</a></li>
+      <li><a href="#pricing" data-en="Pricing" data-hi="मूल्य">Pricing</a></li>
+      <li><a href="#testimonials" data-en="Reviews" data-hi="समीक्षाएं">Reviews</a></li>
+      <li><a href="#booking" class="nav-cta" data-en="Book Now" data-hi="अभी बुक करें">Book Now</a></li>
+    </ul>
+    <div class="lang-switcher">
+      <button class="lang-btn active" id="btnEn" onclick="setLang('en')">EN</button>
+      <span>|</span>
+      <button class="lang-btn" id="btnHi" onclick="setLang('hi')">हिं</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-slider">
+    <div class="slide active" style="background-image:url('images/event-16.jpeg')"></div>
+    <div class="slide" style="background-image:url('images/event-20.jpeg')"></div>
+    <div class="slide" style="background-image:url('images/event-04.jpeg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-sub" data-en="Welcome to Shri Ram Tent House" data-hi="श्री राम टेंट हाउस में आपका स्वागत है">Welcome to Shri Ram Tent House</p>
+    <h1 data-en="Making Your Events<br/><span>Grand & Memorable</span>" data-hi="आपके आयोजनों को<br/><span>भव्य और यादगार</span> बनाएं">Making Your Events<br/><span>Grand & Memorable</span></h1>
+    <p class="hero-desc" data-en="Premium wedding tents, royal decorations, and complete event solutions — crafted with love and tradition." data-hi="प्रीमियम वेडिंग टेंट, शाही सजावट और संपूर्ण इवेंट समाधान — प्यार और परंपरा के साथ।">Premium wedding tents, royal decorations, and complete event solutions — crafted with love and tradition.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn btn-primary" data-en="Book Now" data-hi="अभी बुक करें">Book Now</a>
+      <a href="#gallery" class="btn btn-outline" data-en="View Gallery" data-hi="गैलरी देखें">View Gallery</a>
+    </div>
+    <div class="hero-stats">
+      <div><h3>500+</h3><p data-en="Events Done" data-hi="आयोजन पूरे">Events Done</p></div>
+      <div><h3>20+</h3><p data-en="Years Experience" data-hi="वर्षों का अनुभव">Years Experience</p></div>
+      <div><h3>1000+</h3><p data-en="Happy Families" data-hi="खुश परिवार">Happy Families</p></div>
+    </div>
+  </div>
+  <div class="slider-dots">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-sub" data-en="Our Story" data-hi="हमारी कहानी">Our Story</p>
+      <h2 data-en="About Shri Ram Tent House" data-hi="श्री राम टेंट हाउस के बारे में">About Shri Ram Tent House</h2>
+      <div class="divider"><span>❖</span></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="images/shriram.jpg" alt="Shri Ram Ji"/>
+        <div class="about-badge"><h3>20+</h3><p data-en="Years of Trust" data-hi="वर्षों का विश्वास">Years of Trust</p></div>
+      </div>
+      <div class="about-text">
+        <h3 data-en="A Legacy of Grand Celebrations" data-hi="भव्य उत्सवों की विरासत">A Legacy of Grand Celebrations</h3>
+
+        <!-- Shri Ram Ji Blessing Block -->
+        <div class="shriram-blessing">
+          <img src="images/shriram.jpg" alt="Shri Ram Ji" class="shriram-photo"/>
+          <div class="blessing-text">
+            <p class="blessing-line" data-en="🙏 By the divine blessings of Shri Ram Ji, we have built this business with devotion, honesty, and love. We are forever grateful to God for every success and every smile we have brought to our customers' faces. — Jai Shri Ram 🙏" data-hi="🙏 श्री राम जी की दिव्य कृपा से हमने इस व्यवसाय को समर्पण, ईमानदारी और प्रेम के साथ बनाया है। हम ईश्वर के प्रति सदा आभारी हैं हर सफलता के लिए और हर उस मुस्कान के लिए जो हमने अपने ग्राहकों के चेहरे पर लाई है। — जय श्री राम 🙏">🙏 By the divine blessings of Shri Ram Ji, we have built this business with devotion, honesty, and love. We are forever grateful to God for every success and every smile we have brought to our customers' faces. — Jai Shri Ram 🙏</p>
+          </div>
+        </div>
+
+        <p data-en="Shri Ram Tent House was founded with a single vision — to make every celebration as grand as the dreams behind it. For over two decades, we have been the most trusted name in wedding and event decoration across the region." data-hi="श्री राम टेंट हाउस की स्थापना एक ही दृष्टि से हुई — हर उत्सव को उसके सपनों जितना भव्य बनाना। दो दशकों से अधिक समय से, हम इस क्षेत्र में शादी और इवेंट सजावट में सबसे विश्वसनीय नाम रहे हैं।">Shri Ram Tent House was founded with a single vision — to make every celebration as grand as the dreams behind it. For over two decades, we have been the most trusted name in wedding and event decoration across the region.</p>
+        <p data-en="Under the dedicated leadership of <strong>Parshotam Lal Sabharwal</strong> and <strong>Sunny Sabharwal</strong>, we have transformed thousands of events into unforgettable memories — from intimate family gatherings to grand royal weddings." data-hi="<strong>पारसोतम लाल सभरवाल</strong> और <strong>सनी सभरवाल</strong> के समर्पित नेतृत्व में, हमने हजारों आयोजनों को अविस्मरणीय यादों में बदला है।">Under the dedicated leadership of <strong>Parshotam Lal Sabharwal</strong> and <strong>Sunny Sabharwal</strong>, we have transformed thousands of events into unforgettable memories — from intimate family gatherings to grand royal weddings.</p>
+        <div class="about-features">
+          <div class="feature-item"><i class="fas fa-check-circle"></i><span data-en="Premium Quality Materials" data-hi="उच्च गुणवत्ता सामग्री">Premium Quality Materials</span></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><span data-en="On-Time Delivery & Setup" data-hi="समय पर डिलीवरी और सेटअप">On-Time Delivery & Setup</span></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><span data-en="Experienced & Skilled Team" data-hi="अनुभवी और कुशल टीम">Experienced & Skilled Team</span></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><span data-en="Customized Packages" data-hi="अनुकूलित पैकेज">Customized Packages</span></div>
+        </div>
+        <div class="owners">
+          <div class="owner-card">
+            <div class="owner-img-wrap parshotam-wrap">
+              <img src="images/parshotam-sabharwal.jpeg" alt="Parshotam Lal Sabharwal" class="owner-photo parshotam-photo"/>
+            </div>
+            <h4 data-en="Parshotam Lal Sabharwal" data-hi="पारसोतम लाल सभरवाल">Parshotam Lal Sabharwal</h4>
+            <p data-en="Founder & Director" data-hi="संस्थापक और निदेशक">Founder & Director</p>
+          </div>
+          <div class="owner-card">
+            <div class="owner-img-wrap">
+              <img src="images/sunny-sabharwal.jpeg" alt="Sunny Sabharwal" class="owner-photo"/>
+            </div>
+            <h4 data-en="Sunny Sabharwal" data-hi="सनी सभरवाल">Sunny Sabharwal</h4>
+            <p data-en="Co-Owner & Operations Head" data-hi="सह-मालिक और संचालन प्रमुख">Co-Owner & Operations Head</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-sub">What We Offer</p>
+      <h2>Our Premium Services</h2>
+      <div class="divider"><span>❖</span></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🏕️</div>
+        <h3>Wedding Tent Setup</h3>
+        <p>Majestic shamianas and royal tents with elegant draping, floral arches, and premium fabric for your dream wedding.</p>
+        <a href="#booking" class="service-link">Enquire Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌸</div>
+        <h3>Party Decorations</h3>
+        <p>Stunning balloon setups, floral arrangements, themed backdrops, and table centerpieces for every occasion.</p>
+        <a href="#booking" class="service-link">Enquire Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💡</div>
+        <h3>Lighting & Sound</h3>
+        <p>Fairy lights, LED setups, chandeliers, and professional sound systems to set the perfect ambiance.</p>
+        <a href="#booking" class="service-link">Enquire Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🍽️</div>
+        <h3>Catering Setup</h3>
+        <p>Complete catering arrangement including food stalls, serving counters, crockery, and buffet setups.</p>
+        <a href="#booking" class="service-link">Enquire Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🎭</div>
+        <h3>Stage & Furniture</h3>
+        <p>Grand stages, mandap setups, royal seating arrangements, and premium furniture for every event type.</p>
+        <a href="#booking" class="service-link">Enquire Now →</a>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📸</div>
+        <h3>Photo Booth Setup</h3>
+        <p>Customized photo booth corners with props, floral walls, and neon signs for perfect event memories.</p>
+        <a href="#booking" class="service-link">Enquire Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section class="gallery section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-sub">Our Work</p>
+      <h2>Event Gallery</h2>
+      <div class="divider"><span>❖</span></div>
+    </div>
+    <div class="gallery-tabs">
+      <button class="tab-btn active" onclick="filterGallery('all', this)">All</button>
+      <button class="tab-btn" onclick="filterGallery('wedding', this)">Wedding</button>
+      <button class="tab-btn" onclick="filterGallery('birthday', this)">Birthday</button>
+      <button class="tab-btn" onclick="filterGallery('corporate', this)">Corporate</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-01.jpeg" alt="Wedding Event"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Wedding Event</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-02.jpeg" alt="Wedding Decor"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Wedding Decor</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-03.jpeg" alt="Wedding Setup"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Wedding Setup</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-04.jpeg" alt="Grand Wedding"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Grand Wedding</p></div>
+      </div>
+      <div class="gallery-item birthday" onclick="openLightbox(this)">
+        <img src="images/event-05.jpeg" alt="Birthday Party"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Birthday Party</p></div>
+      </div>
+      <div class="gallery-item birthday" onclick="openLightbox(this)">
+        <img src="images/event-06.jpeg" alt="Birthday Celebration"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Birthday Celebration</p></div>
+      </div>
+      <div class="gallery-item birthday" onclick="openLightbox(this)">
+        <img src="images/event-07.jpeg" alt="Party Decoration"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Party Decoration</p></div>
+      </div>
+      <div class="gallery-item corporate" onclick="openLightbox(this)">
+        <img src="images/event-08.jpeg" alt="Corporate Event"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Corporate Event</p></div>
+      </div>
+      <div class="gallery-item corporate" onclick="openLightbox(this)">
+        <img src="images/event-09.jpeg" alt="Event Setup"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Event Setup</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-10.jpeg" alt="Tent Setup"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Tent Setup</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-11.jpeg" alt="Floral Decor"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Floral Decor</p></div>
+      </div>
+      <div class="gallery-item birthday" onclick="openLightbox(this)">
+        <img src="images/event-12.jpeg" alt="Special Occasion"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Special Occasion</p></div>
+      </div>
+      <div class="gallery-item birthday" onclick="openLightbox(this)">
+        <img src="images/event-13.jpeg" alt="Celebration"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Celebration</p></div>
+      </div>
+      <div class="gallery-item corporate" onclick="openLightbox(this)">
+        <img src="images/event-14.jpeg" alt="Stage Setup"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Stage Setup</p></div>
+      </div>
+      <div class="gallery-item corporate" onclick="openLightbox(this)">
+        <img src="images/event-15.jpeg" alt="Lighting Setup"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Lighting Setup</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-16.jpeg" alt="Grand Event"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Grand Event</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-17.jpeg" alt="Royal Decoration"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Royal Decoration</p></div>
+      </div>
+      <div class="gallery-item birthday" onclick="openLightbox(this)">
+        <img src="images/event-18.jpeg" alt="Special Event"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Special Event</p></div>
+      </div>
+      <div class="gallery-item corporate" onclick="openLightbox(this)">
+        <img src="images/event-19.jpeg" alt="Premium Setup"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Premium Setup</p></div>
+      </div>
+      <div class="gallery-item wedding" onclick="openLightbox(this)">
+        <img src="images/event-20.jpeg" alt="Elegant Decor"/>
+        <div class="gallery-overlay"><i class="fas fa-expand"></i><p>Elegant Decor</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt=""/>
+</div>
+
+<!-- PRICING SECTION -->
+<section class="pricing section" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-sub">Our Packages</p>
+      <h2>Pricing Plans</h2>
+      <div class="divider"><span>❖</span></div>
+    </div>
+    <div class="pricing-grid">
+
+      <!-- STARTER -->
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3>Starter</h3>
+          <div class="price">₹8,000<span>/event</span></div>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Basic Tent (Small)</li>
+          <li><i class="fas fa-check"></i> 20 Chairs & Tables</li>
+          <li><i class="fas fa-check"></i> Simple Lighting</li>
+          <li><i class="fas fa-times"></i> Floral Decor</li>
+          <li><i class="fas fa-times"></i> Sound System</li>
+          <li><i class="fas fa-times"></i> Stage Setup</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline-dark">Book Starter</a>
+      </div>
+
+      <!-- ECONOMY -->
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3>Economy</h3>
+          <div class="price">₹15,000<span>/event</span></div>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Standard Tent</li>
+          <li><i class="fas fa-check"></i> 40 Chairs & Tables</li>
+          <li><i class="fas fa-check"></i> Basic Lighting</li>
+          <li><i class="fas fa-check"></i> Simple Floral Decor</li>
+          <li><i class="fas fa-times"></i> Sound System</li>
+          <li><i class="fas fa-times"></i> Stage Setup</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline-dark">Book Economy</a>
+      </div>
+
+      <!-- BASIC -->
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3>Basic</h3>
+          <div class="price">₹25,000<span>/event</span></div>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Standard Tent Setup</li>
+          <li><i class="fas fa-check"></i> 50 Chairs & Tables</li>
+          <li><i class="fas fa-check"></i> Basic Lighting</li>
+          <li><i class="fas fa-check"></i> Basic Floral Decor</li>
+          <li><i class="fas fa-times"></i> Sound System</li>
+          <li><i class="fas fa-times"></i> Stage Setup</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline-dark">Book Basic</a>
+      </div>
+
+      <!-- PREMIUM (featured) -->
+      <div class="pricing-card featured">
+        <div class="popular-badge">Most Popular</div>
+        <div class="pricing-header">
+          <h3>Premium</h3>
+          <div class="price">₹65,000<span>/event</span></div>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Premium Tent & Draping</li>
+          <li><i class="fas fa-check"></i> LED & Fairy Lights</li>
+          <li><i class="fas fa-check"></i> 150 Chairs & Tables</li>
+          <li><i class="fas fa-check"></i> Full Floral Decor</li>
+          <li><i class="fas fa-check"></i> Sound System</li>
+          <li><i class="fas fa-check"></i> Basic Stage Setup</li>
+        </ul>
+        <a href="#booking" class="btn btn-primary">Book Premium</a>
+      </div>
+
+      <!-- LUXURY -->
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <h3>Luxury</h3>
+          <div class="price">₹1,50,000<span>/event</span></div>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Royal Shamiana Setup</li>
+          <li><i class="fas fa-check"></i> Chandelier & Full Lighting</li>
+          <li><i class="fas fa-check"></i> 300+ Chairs & Tables</li>
+          <li><i class="fas fa-check"></i> Premium Floral & Theme Decor</li>
+          <li><i class="fas fa-check"></i> Pro Sound & DJ Setup</li>
+          <li><i class="fas fa-check"></i> Grand Stage & Mandap</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline-dark">Book Luxury</a>
+      </div>
+
+      <!-- ROYAL -->
+      <div class="pricing-card royal-card">
+        <div class="pricing-header">
+          <h3>👑 Royal</h3>
+          <div class="price">₹3,00,000<span>/event</span></div>
+        </div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Grand Royal Tent Palace</li>
+          <li><i class="fas fa-check"></i> Full Chandelier + LED Wall</li>
+          <li><i class="fas fa-check"></i> 500+ Chairs & Tables</li>
+          <li><i class="fas fa-check"></i> Luxury Floral + Theme Decor</li>
+          <li><i class="fas fa-check"></i> Live Band + DJ + Sound</li>
+          <li><i class="fas fa-check"></i> Grand Stage + Mandap + Catering</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline-dark">Book Royal</a>
+      </div>
+
+    </div>
+
+    <!-- CUSTOMISED PLAN -->
+    <div class="custom-plan">
+      <div class="custom-plan-inner">
+        <div class="custom-icon">✨</div>
+        <div class="custom-text">
+          <h3 data-en="Customised Plan — Your Dream, Your Budget" data-hi="कस्टमाइज्ड प्लान — आपका सपना, आपका बजट">Customised Plan — Your Dream, Your Budget</h3>
+          <p data-en="Don't see a plan that fits? No problem! We create fully personalised packages tailored exactly to your event requirements and budget. Every detail — from tent size to lighting, flowers to furniture — is customised just for you. Price is decided after discussion." data-hi="कोई प्लान सही नहीं लगा? कोई बात नहीं! हम आपकी जरूरत और बजट के अनुसार पूरी तरह से व्यक्तिगत पैकेज बनाते हैं। टेंट से लेकर लाइटिंग, फूलों से फर्नीचर तक — सब कुछ सिर्फ आपके लिए। कीमत बातचीत के बाद तय होती है।">Don't see a plan that fits? No problem! We create fully personalised packages tailored exactly to your event requirements and budget. Every detail — from tent size to lighting, flowers to furniture — is customised just for you. Price is decided after discussion.</p>
+        </div>
+        <a href="https://wa.me/919814893718?text=Hi, I want a customised event package" target="_blank" class="btn btn-primary custom-btn">
+          <i class="fab fa-whatsapp"></i> Discuss on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-sub">What Clients Say</p>
+      <h2>Customer Reviews</h2>
+      <div class="divider"><span>❖</span></div>
+    </div>
+    <div class="testimonials-slider" id="testimonialsSlider">
+      <div class="testimonial-card active">
+        <div class="stars">★★★★★</div>
+        <p>"Shri Ram Tent House made our wedding absolutely magical. The decoration was beyond our expectations. Parshotam ji and Sunny ji personally ensured everything was perfect!"</p>
+        <div class="reviewer"><div class="reviewer-avatar">R</div><div><h4>Rahul Sharma</h4><p>Wedding Client, Delhi</p></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"We hired them for our daughter's birthday party and the setup was stunning. Very professional team, on-time delivery, and excellent quality. Highly recommended!"</p>
+        <div class="reviewer"><div class="reviewer-avatar">P</div><div><h4>Priya Mehta</h4><p>Birthday Event, Noida</p></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Best tent house service in the area. The lighting and stage setup for our corporate event was world-class. Will definitely book again for future events."</p>
+        <div class="reviewer"><div class="reviewer-avatar">A</div><div><h4>Amit Verma</h4><p>Corporate Event, Gurgaon</p></div></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Sunny bhai handled everything so smoothly. From tent to catering setup, everything was top-notch. Our guests were amazed by the decoration. Thank you Shri Ram Tent House!"</p>
+        <div class="reviewer"><div class="reviewer-avatar">S</div><div><h4>Sunita Kapoor</h4><p>Wedding Client, Faridabad</p></div></div>
+      </div>
+    </div>
+    <div class="testimonial-controls">
+      <button onclick="prevTestimonial()"><i class="fas fa-chevron-left"></i></button>
+      <button onclick="nextTestimonial()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING / CONTACT SECTION -->
+<section class="booking section" id="booking">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-sub">Get In Touch</p>
+      <h2>Book Your Event</h2>
+      <div class="divider"><span>❖</span></div>
+    </div>
+    <div class="booking-grid">
+      <div class="booking-form-wrap">
+        <form class="booking-form" id="bookingForm" onsubmit="submitForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" placeholder="Your Name" required/>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" placeholder="+91 XXXXX XXXXX" required/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Event Type *</label>
+              <select required>
+                <option value="">Select Event Type</option>
+                <option>Wedding</option>
+                <option>Birthday Party</option>
+                <option>Corporate Event</option>
+                <option>Engagement</option>
+                <option>Anniversary</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Event Date *</label>
+              <input type="date" required/>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Package</label>
+            <select>
+              <option value="">Select Package</option>
+              <option>Basic - ₹25,000</option>
+              <option>Premium - ₹65,000</option>
+              <option>Luxury - ₹1,50,000</option>
+              <option>Custom Package</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message / Special Requirements</label>
+            <textarea rows="4" placeholder="Tell us about your event..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Booking Request</button>
+        </form>
+        <div class="success-msg" id="successMsg">
+          <i class="fas fa-check-circle"></i>
+          <h3>Booking Request Sent!</h3>
+          <p>We'll contact you within 24 hours. Thank you!</p>
+        </div>
+      </div>
+      <div class="contact-info">
+        <h3>Contact Us Directly</h3>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div><p>Call Us — Sunny Sabharwal</p><a href="tel:+919814893718">+91 98148 93718</a></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div><p>Call Us — Parshotam Lal Sabharwal</p><a href="tel:+917696547521">+91 76965 47521</a></div>
+        </div>
+        <div class="contact-item">
+          <i class="fab fa-whatsapp"></i>
+          <div><p>WhatsApp — Sunny Sabharwal</p><a href="https://wa.me/919814893718?text=Hi, I want to book an event" target="_blank">Chat on WhatsApp</a></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div><p>Location</p><span>Arya Wali Gali, Ludhiana, Punjab - 141001</span></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div><p>Working Hours</p><span>Mon - Sun: 9:00 AM - 8:00 PM</span></div>
+        </div>
+        <div class="quick-btns">
+          <a href="tel:+919814893718" class="btn btn-call"><i class="fas fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/919814893718?text=Hi, I want to book an event" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </div>
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3419.8!2d75.8573!3d30.9010!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391a837462345678%3A0x0!2sArya%20Nagar%2C%20Ludhiana%2C%20Punjab%20141001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🏮 Shri Ram Tent House</h3>
+        <p>Making your events grand and memorable since decades. Trusted by 1000+ families across the region.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#booking">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Wedding Tent Setup</a></li>
+          <li><a href="#services">Party Decorations</a></li>
+          <li><a href="#services">Lighting & Sound</a></li>
+          <li><a href="#services">Catering Setup</a></li>
+          <li><a href="#services">Stage & Furniture</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fas fa-phone"></i> Sunny: +91 98148 93718</p>
+        <p><i class="fas fa-phone"></i> Parshotam: +91 76965 47521</p>
+        <p><i class="fab fa-whatsapp"></i> +91 98148 93718</p>
+        <p><i class="fas fa-map-marker-alt"></i> Arya Wali Gali, Ludhiana, Punjab</p>
+        <p><i class="fas fa-envelope"></i> info@shrirамtenthouse.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Shri Ram Tent House | Owned by Parshotam Lal Sabharwal & Sunny Sabharwal | All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
