@@ -96,13 +96,38 @@ setInterval(nextTestimonial, 6000);
 // ===== BOOKING FORM =====
 function submitForm(e) {
   e.preventDefault();
-  document.getElementById('bookingForm').style.display = 'none';
+  const form = document.getElementById('bookingForm');
+  const inputs = form.querySelectorAll('input, select, textarea');
+  
+  const name = inputs[0].value;
+  const phone = inputs[1].value;
+  const eventType = inputs[2].value;
+  const date = inputs[3].value;
+  const pkg = inputs[4].value;
+  const message = inputs[5].value;
+
+  const text = `🙏 *New Booking Request — Shri Ram Tent House*
+
+👤 *Name:* ${name}
+📞 *Phone:* ${phone}
+🎉 *Event Type:* ${eventType}
+📅 *Event Date:* ${date}
+💰 *Package:* ${pkg || 'Not selected'}
+📝 *Message:* ${message || 'No special requirements'}
+
+_Sent from shrirамtenthouse website_`;
+
+  const encoded = encodeURIComponent(text);
+  window.open(`https://wa.me/919814893718?text=${encoded}`, '_blank');
+
+  // Show success message
+  form.style.display = 'none';
   document.getElementById('successMsg').style.display = 'block';
   setTimeout(() => {
-    document.getElementById('bookingForm').style.display = 'block';
+    form.style.display = 'block';
     document.getElementById('successMsg').style.display = 'none';
-    document.getElementById('bookingForm').reset();
-  }, 4000);
+    form.reset();
+  }, 5000);
 }
 
 // ===== SCROLL ANIMATIONS =====
